@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hariom Pandey — Senior Frontend &amp; Full-Stack Engineer</title>
+  <meta
+    name="description"
+    content="Hariom Pandey is a Senior Frontend and Full-Stack Engineer specializing in Vue, Nuxt, Angular, TypeScript, Web Performance, and SSR reliability. Based in Ahmedabad, India."
+  />
+  <meta property="og:title" content="Hariom Pandey — Senior Frontend &amp; Full-Stack Engineer" />
+  <meta
+    property="og:description"
+    content="6 years building high-traffic SSR marketplaces, B2B fintech platforms, and thoughtful web products in Vue, Nuxt, Angular, and TypeScript."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hariompandey.me/" />
+  <link rel="canonical" href="https://hariompandey.me/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Modern editorial + geometric + mono typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Scroll reading hairline -->
+  <div class="reading-bar" aria-hidden="true">
+    <div id="reading-bar-fill" class="reading-bar__fill"></div>
+  </div>
+
+  <!-- Tactile archival paper grain overlay (zero image weight) -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Top desk bar (quiet utilities outside the paper sheet) -->
+  <nav class="desk-bar" aria-label="Document utilities">
+    <div class="desk-bar__inner">
+      <div class="desk-bar__meta">
+        <span class="mono">HARIOMPANDEY.ME</span>
+        <span class="desk-bar__sep" aria-hidden="true">/</span>
+        <span id="ist-clock" class="mono">AHMEDABAD · IST</span>
+      </div>
+      <div class="desk-bar__actions">
+        <button id="toggle-all-btn" type="button" class="utility-btn" aria-pressed="false">
+          Expand details
+        </button>
+        <button id="print-btn" type="button" class="utility-btn">
+          Save PDF
+        </button>
+        <button id="copy-email-top" type="button" class="utility-btn utility-btn--accent">
+          Copy email
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Archival Paper Sheet -->
+  <main class="sheet-wrap">
+    <article class="paper-sheet" aria-label="Curriculum Vitae and Portfolio of Hariom Pandey">
+      <!-- Subtle print-sheet corner crop marks -->
+      <span class="crop-mark crop-mark--tl" aria-hidden="true"></span>
+      <span class="crop-mark crop-mark--tr" aria-hidden="true"></span>
+      <span class="crop-mark crop-mark--bl" aria-hidden="true"></span>
+      <span class="crop-mark crop-mark--br" aria-hidden="true"></span>
+
+      <!-- =============================================================== -->
+      <!-- MASTHEAD                                                        -->
+      <!-- =============================================================== -->
+      <header class="masthead">
+        <div class="masthead__folio reveal-init" style="--delay: 0ms;">
+          <span class="mono">CURRICULUM VITAE · FOLIO 2026</span>
+          <span class="mono masthead__status">
+            <span class="status-dot" aria-hidden="true"></span>
+            OPEN TO ROLES &amp; SELECT FREELANCE
+          </span>
+        </div>
+
+        <hr class="rule rule--strong draw-rule" style="--delay: 60ms;" />
+
+        <div class="masthead__main">
+          <div class="masthead__identity">
+            <h1 class="masthead__name reveal-init" style="--delay: 90ms;">
+              Hariom Pandey
+            </h1>
+            <p class="masthead__role reveal-init" style="--delay: 150ms;">
+              Senior Frontend &amp; Full-Stack Engineer —
+              <em>Vue, Nuxt, Angular, TypeScript &amp; Web Performance</em>
+            </p>
+          </div>
+
+          <ul class="masthead__links reveal-init" style="--delay: 210ms;">
+            <li>
+              <a href="mailto:pandeyhariom111@gmail.com" class="ink-link">
+                <span>pandeyhariom111@gmail.com</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/hariompandey111" target="_blank" rel="noreferrer" class="ink-link">
+                <span>github.com/hariompandey111</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com/in/hariom-p-159a32193" target="_blank" rel="noreferrer" class="ink-link">
+                <span>linkedin.com/in/hariom-p-159a32193</span>
+                <span class="arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li class="masthead__loc mono">Ahmedabad, India · Rooted in Varanasi</li>
+          </ul>
+        </div>
+      </header>
+
+      <!-- =============================================================== -->
+      <!-- 01 / PROFILE                                                    -->
+      <!-- =============================================================== -->
+      <section class="section reveal-on-scroll" aria-labelledby="sec-profile">
+        <div class="section__head">
+          <span class="section__num mono">01</span>
+          <h2 id="sec-profile" class="section__title mono">PROFILE</h2>
+        </div>
+        <div class="section__body">
+          <p class="lead-copy">
+            Six years shipping production web applications across high-traffic SSR marketplaces, B2B fintech, and embedded SaaS products for teams in Europe and the Middle East. I specialize in turning sluggish, complex interfaces into <em>calm, fast, dependable software</em>—from slicing 500 ms+ hydration bursts into sub-50 ms tasks and diagnosing multi-gigabyte Node.js heap leaks, to shipping full-stack Vue, Laravel, and AI workflows end to end.
+          </p>
+
+          <!-- Clean horizontal impact ledger -->
+          <dl class="ledger" aria-label="Selected impact highlights">
+            <div class="ledger__item">
+              <dt class="mono">MOBILE LCP</dt>
+              <dd class="ledger__val" data-count-text="5.1s → 3.9s">5.1s → 3.9s</dd>
+              <span class="ledger__sub">-48% hero image bytes</span>
+            </div>
+            <div class="ledger__item">
+              <dt class="mono">MAIN THREAD</dt>
+              <dd class="ledger__val">&lt;50 ms</dd>
+              <span class="ledger__sub">Shared queue · 91 components</span>
+            </div>
+            <div class="ledger__item">
+              <dt class="mono">DELIVERY</dt>
+              <dd class="ledger__val" data-count="2600" data-suffix="+">2,600+</dd>
+              <span class="ledger__sub">Commits · #1 of 34 engineers</span>
+            </div>
+            <div class="ledger__item">
+              <dt class="mono">RELIABILITY</dt>
+              <dd class="ledger__val" data-count="2300" data-suffix="+">2,300+</dd>
+              <span class="ledger__sub">Vitest, Jest &amp; Playwright specs</span>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <hr class="rule draw-rule" />
+
+      <!-- =============================================================== -->
+      <!-- 02 / EXPERIENCE                                                 -->
+      <!-- =============================================================== -->
+      <section class="section reveal-on-scroll" aria-labelledby="sec-experience">
+        <div class="section__head">
+          <span class="section__num mono">02</span>
+          <h2 id="sec-experience" class="section__title mono">EXPERIENCE</h2>
+        </div>
+
+        <div class="section__body">
+          <!-- Company 1: Zignuts Technolabs -->
+          <div class="company-block">
+            <div class="company-header">
+              <div>
+                <h3 class="company-name">Zignuts Technolabs</h3>
+                <p class="company-role">Senior Frontend &amp; Full-Stack Engineer (UI Developer) · Ahmedabad, India</p>
+              </div>
+              <span class="mono company-dates">JAN 2023 – PRESENT</span>
+            </div>
+            <p class="company-summary">
+              Led frontend delivery, SSR reliability, and cross-stack features across long-term engagements for European and Middle Eastern product companies; most active contributor on three client codebases.
+            </p>
+
+            <!-- Accordion Engagements -->
+            <div class="engagements">
+              <!-- Engagement 1 (open by default so visitors immediately see depth) -->
+              <div class="entry is-open">
+                <button
+                  type="button"
+                  class="entry__trigger"
+                  aria-expanded="true"
+                  aria-controls="panel-marketplace"
+                >
+                  <div class="entry__meta">
+                    <span class="mono entry__period">APR 2026 – PRESENT</span>
+                    <h4 class="entry__title">High-Traffic Online Marketplace (SSR, 15 Languages)</h4>
+                    <span class="entry__stack mono">Nuxt 4 · Vue 3 · TypeScript · TanStack Query · Node SSR · K8s</span>
+                  </div>
+                  <span class="entry__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <path class="icon-h" d="M3 8h10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                      <path class="icon-v" d="M8 3v10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                </button>
+                <div id="panel-marketplace" class="entry__panel">
+                  <div class="entry__panel-inner">
+                    <ul class="detail-list">
+                      <li><strong>Mobile performance rescue:</strong> Replaced burst hydration across 91 components with a shared hydration queue, breaking 500–600 ms main-thread blocks into sub-50 ms slices after traces revealed 18–21 s interactivity delays.</li>
+                      <li><strong>Core Web Vitals:</strong> Cut collection-page mobile LCP from <strong>5.1 s → 3.9 s</strong> (LCP image load 2.1 s → 0.3 s), removed a duplicate hero-image download (-48% image bytes), and fixed a 4.5 s Suspense re-render delay.</li>
+                      <li><strong>Production SSR triage:</strong> Diagnosed a ~3 GB Node.js pod heap leak (vs ~180 MB fleet baseline) caused by retained crawler query caches, shipped post-render cleanup + per-pod probes, and resolved a Node/Envoy keep-alive mismatch causing ~650 HTTP 503s/hr.</li>
+                      <li><strong>Developer docs &amp; tooling:</strong> Rebuilt the public OpenAPI portal with a proxied “Try it” console, 5-language samples, and <code class="inline-code">llms.txt</code>; built multi-run Lighthouse median &amp; interleaved A/B runners adopted by the team.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Engagement 2 -->
+              <div class="entry">
+                <button
+                  type="button"
+                  class="entry__trigger"
+                  aria-expanded="false"
+                  aria-controls="panel-gateway"
+                >
+                  <div class="entry__meta">
+                    <span class="mono entry__period">FEB 2026 – APR 2026</span>
+                    <h4 class="entry__title">Digital &amp; Crypto Payment Gateway — Merchant Dashboard</h4>
+                    <span class="entry__stack mono">Nuxt 4 · Vue 3 · TypeScript · Pinia · Vitest · Playwright</span>
+                  </div>
+                  <span class="entry__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <path class="icon-h" d="M3 8h10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                      <path class="icon-v" d="M8 3v10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                </button>
+                <div id="panel-gateway" class="entry__panel">
+                  <div class="entry__panel-inner">
+                    <ul class="detail-list">
+                      <li><strong>Test coverage ownership:</strong> Authored ~150 test files and <strong>1,300+ test cases</strong> (Vitest, Vue Test Utils, 25 Playwright E2E specs) across composables, withdrawals, and merchant journeys; top contributor on the codebase.</li>
+                      <li><strong>Architecture &amp; merchant flows:</strong> Introduced a domain-first structure with Swagger-generated typed API clients, 2FA withdrawal flows with recovery codes, webhook management, CSV exports, and an embeddable <code class="inline-code">postMessage</code> deposit flow.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Engagement 3 -->
+              <div class="entry">
+                <button
+                  type="button"
+                  class="entry__trigger"
+                  aria-expanded="false"
+                  aria-controls="panel-fintech"
+                >
+                  <div class="entry__meta">
+                    <span class="mono entry__period">JAN 2025 – FEB 2026</span>
+                    <h4 class="entry__title">AI Accounts-Receivable Automation SaaS (B2B Fintech, Middle East)</h4>
+                    <span class="entry__stack mono">Vue 3 · TypeScript · Laravel 10 · GraphQL · Python FastAPI · OpenAI</span>
+                  </div>
+                  <span class="entry__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <path class="icon-h" d="M3 8h10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                      <path class="icon-v" d="M8 3v10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                </button>
+                <div id="panel-fintech" class="entry__panel">
+                  <div class="entry__panel-inner">
+                    <ul class="detail-list">
+                      <li><strong>Top contributor of 34 engineers (2,600+ commits):</strong> Migrated core modules from Vue Options API JS to Vue 3 Composition API + TypeScript and contributed across 245 Laravel PHP backend files (controllers, services, migrations, N+1 fixes).</li>
+                      <li><strong>AI chart builder:</strong> Built an end-to-end natural-language-to-SQL chart workflow spanning Vue, Laravel, and an OpenAI-backed Python FastAPI service over per-tenant views, rendering saved editable ApexCharts widgets.</li>
+                      <li><strong>Finance &amp; messaging workflows:</strong> Delivered Direct Debit mandates, AP approvals, unified email + WhatsApp collections inbox, Arabic RTL support, shared PrimeVue theme library, and MFA/Xero/ERPNext integrations.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Engagement 4 -->
+              <div class="entry">
+                <button
+                  type="button"
+                  class="entry__trigger"
+                  aria-expanded="false"
+                  aria-controls="panel-booking"
+                >
+                  <div class="entry__meta">
+                    <span class="mono entry__period">SEP 2023 – OCT 2024</span>
+                    <h4 class="entry__title">Booking &amp; Scheduling Micro-Frontend (European Digital Commerce)</h4>
+                    <span class="entry__stack mono">Angular 16 · NgRx · RxJS · Jest · Symfony (PHP) · Tailwind</span>
+                  </div>
+                  <span class="entry__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <path class="icon-h" d="M3 8h10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                      <path class="icon-v" d="M8 3v10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                </button>
+                <div id="panel-booking" class="entry__panel">
+                  <div class="entry__panel-inner">
+                    <ul class="detail-list">
+                      <li><strong>Top contributor among 33 engineers (~1,200 commits):</strong> Led frontend delivery of an embedded Calendly-style booking product with timezone-aware availability, custom <code class="inline-code">date-fns</code> calendar, two-way Google Calendar sync, and Zoom integration.</li>
+                      <li><strong>State, backend &amp; TDD:</strong> Architected NgRx feature slices with marble-tested effects and route resolvers, contributed Symfony entities/controllers/PHPUnit specs, and maintained a <strong>1,000+ Jest test suite (~89% line coverage)</strong>.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Engagement 5 -->
+              <div class="entry">
+                <button
+                  type="button"
+                  class="entry__trigger"
+                  aria-expanded="false"
+                  aria-controls="panel-earlier"
+                >
+                  <div class="entry__meta">
+                    <span class="mono entry__period">2023</span>
+                    <h4 class="entry__title">Earlier Client Deliveries — Migrations, Healthcare &amp; Analytics</h4>
+                    <span class="entry__stack mono">Vue 2/3 · Nuxt 2/3 · Angular 14 · D3.js · Chart.js</span>
+                  </div>
+                  <span class="entry__icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <path class="icon-h" d="M3 8h10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                      <path class="icon-v" d="M8 3v10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" />
+                    </svg>
+                  </span>
+                </button>
+                <div id="panel-earlier" class="entry__panel">
+                  <div class="entry__panel-inner">
+                    <ul class="detail-list">
+                      <li><strong>B2B token-exchange platform:</strong> Migrated merchant and admin panels from Vue 2/Vuex to Vue 3, Nuxt 3, and Pinia (SSR/SSG).</li>
+                      <li><strong>Healthcare booking (Netherlands):</strong> Built Vue component architecture, iframe integration, and Google Maps journey preview.</li>
+                      <li><strong>Market-intelligence &amp; ITSM platforms:</strong> Built a Nuxt product site with D3.js/Chart.js visualizations and an Angular 14/NgRx problem-management module.</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Company 2: Appunik Services -->
+          <div class="company-block company-block--secondary">
+            <div class="company-header">
+              <div>
+                <h3 class="company-name">Appunik Services</h3>
+                <p class="company-role">Frontend Engineer · Ahmedabad, India</p>
+              </div>
+              <span class="mono company-dates">DEC 2020 – DEC 2022</span>
+            </div>
+            <ul class="detail-list detail-list--compact">
+              <li><strong>SEC regulatory compliance &amp; analytics platform:</strong> Owned a sub-module end to end in Angular 13 &amp; DevExtreme serving <strong>200+ financial institutions</strong>.</li>
+              <li><strong>Multi-domain MDM &amp; migration:</strong> Delivered 15+ RxJS-driven features and contributed to migrating a legacy AngularJS codebase to Angular 12.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <hr class="rule draw-rule" />
+
+      <!-- =============================================================== -->
+      <!-- 03 / INDEPENDENT BUILDS                                         -->
+      <!-- =============================================================== -->
+      <section class="section reveal-on-scroll" aria-labelledby="sec-builds">
+        <div class="section__head">
+          <span class="section__num mono">03</span>
+          <h2 id="sec-builds" class="section__title mono">BUILDS</h2>
+        </div>
+
+        <div class="section__body">
+          <div class="build-list">
+            <div class="build-row">
+              <div class="build-row__head">
+                <h3 class="build-row__title">
+                  Whetstone <em>(hone)</em>
+                </h3>
+                <span class="mono build-row__tag">Vue 3 · TypeScript · Node.js · SQLite · WebAudio / FFmpeg</span>
+              </div>
+              <p class="build-row__desc">
+                A self-hosted active-learning workbench built around an <em>Explain → Eval → Published Proof</em> loop: in-browser audio/video explainer recording with retake markers and room-aware broadcast DSP denoising, SM-2 spaced-repetition tests generated from personal notes, multi-language Piston &amp; StackBlitz sandboxes, and live public pages.
+              </p>
+            </div>
+
+            <a
+              href="https://github.com/hariompandey111/doculens"
+              target="_blank"
+              rel="noreferrer"
+              class="build-row build-row--link"
+            >
+              <div class="build-row__head">
+                <h3 class="build-row__title">
+                  DocLens <span class="arrow" aria-hidden="true">↗</span>
+                </h3>
+                <span class="mono build-row__tag">Next.js · Express · Postgres + pgvector · RLS</span>
+              </div>
+              <p class="build-row__desc">
+                Multi-tenant document Q&amp;A where every streamed sentence is verified against cited source passages (figures, wording, negation) before reaching the screen—backed by layout-aware PDF table reconstruction, transactional document versioning, and Postgres Row-Level Security.
+              </p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <hr class="rule draw-rule" />
+
+      <!-- =============================================================== -->
+      <!-- 04 / CAPABILITIES & STACK                                       -->
+      <!-- =============================================================== -->
+      <section class="section reveal-on-scroll" aria-labelledby="sec-skills">
+        <div class="section__head">
+          <span class="section__num mono">04</span>
+          <h2 id="sec-skills" class="section__title mono">STACK</h2>
+        </div>
+
+        <div class="section__body">
+          <dl class="spec-table">
+            <div class="spec-row">
+              <dt class="mono">Frontend</dt>
+              <dd>TypeScript, JavaScript (ES2023), Vue 3 (Composition API), Nuxt 3/4, Angular (v9–16), Pinia, NgRx, RxJS, TanStack Query, Tailwind CSS, React &amp; Next.js</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="mono">Performance</dt>
+              <dd>Core Web Vitals (LCP, INP, CLS, TBT), SSR/SSG, lazy &amp; queued hydration, Chrome DevTools profiling, Lighthouse automation, Node.js memory triage</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="mono">Backend &amp; Data</dt>
+              <dd>Node.js (Nitro, Express), PHP 8 (Laravel, Symfony), Python (FastAPI), GraphQL, REST, Socket.IO, PostgreSQL, MySQL, SQLite, Redis</dd>
+            </div>
+            <div class="spec-row">
+              <dt class="mono">Quality &amp; Ops</dt>
+              <dd>Vitest, Jest, Playwright, Cypress, PHPUnit, Docker, GitHub Actions, Sentry, Grafana, SonarCloud, i18n &amp; RTL, WCAG accessibility</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <hr class="rule draw-rule" />
+
+      <!-- =============================================================== -->
+      <!-- 05 / EDUCATION & NOTE                                           -->
+      <!-- =============================================================== -->
+      <section class="section reveal-on-scroll" aria-labelledby="sec-education">
+        <div class="section__head">
+          <span class="section__num mono">05</span>
+          <h2 id="sec-education" class="section__title mono">EDUCATION</h2>
+        </div>
+
+        <div class="section__body">
+          <ul class="edu-list">
+            <li>
+              <div>
+                <strong>Master of Computer Applications (MCA)</strong>
+                <span class="edu-inst">Manipal University Jaipur</span>
+              </div>
+              <span class="mono edu-year">IN PROGRESS</span>
+            </li>
+            <li>
+              <div>
+                <strong>Chartered Accountancy — Intermediate (Group 1)</strong>
+                <span class="edu-inst">Institute of Chartered Accountants of India (ICAI)</span>
+              </div>
+              <span class="mono edu-year">FINANCE</span>
+            </li>
+            <li>
+              <div>
+                <strong>Bachelor of Commerce (B.Com)</strong>
+                <span class="edu-inst">Savitribai Phule Pune University, Pune</span>
+              </div>
+              <span class="mono edu-year">2013 – 2016</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <hr class="rule draw-rule" />
+
+      <!-- =============================================================== -->
+      <!-- 06 / BEYOND THE RESUME & CONTACT                                -->
+      <!-- =============================================================== -->
+      <section class="section section--closing reveal-on-scroll" aria-labelledby="sec-note">
+        <div class="section__head">
+          <span class="section__num mono">06</span>
+          <h2 id="sec-note" class="section__title mono">NOTE</h2>
+        </div>
+
+        <div class="section__body">
+          <p class="personal-note">
+            Rooted in Varanasi, born in Guwahati, and shaped by living across India—Jalandhar, Pulgaon, Pune, and Ahmedabad. Moving from Chartered Accountancy into engineering taught me to value clarity over noise. Away from the keyboard, I spend time meditating, reading J. Krishnamurti and Osho, watching thoughtful cinema, and enjoying unhurried conversations.
+          </p>
+
+          <div class="contact-grid">
+            <div class="contact-card">
+              <div class="mono contact-card__label">FULL-TIME &amp; SENIOR ROLES</div>
+              <p class="contact-card__text">
+                Interested in engineering-driven product teams that care deeply about frontend craft, web performance, and reliability.
+              </p>
+            </div>
+            <div class="contact-card">
+              <div class="mono contact-card__label">SELECT FREELANCE ENGAGEMENTS</div>
+              <p class="contact-card__text">
+                Vue/Nuxt performance &amp; Core Web Vitals rescues, fintech/AI SaaS frontend architecture, and legacy migrations with thorough test suites.
+              </p>
+            </div>
+          </div>
+
+          <div class="closing-cta">
+            <button id="copy-email-bottom" type="button" class="primary-ink-btn">
+              <span>Copy pandeyhariom111@gmail.com</span>
+              <span class="arrow" aria-hidden="true">→</span>
+            </button>
+            <div class="closing-links mono">
+              <a href="https://github.com/hariompandey111" target="_blank" rel="noreferrer" class="ink-link">GitHub ↗</a>
+              <a href="https://linkedin.com/in/hariom-p-159a32193" target="_blank" rel="noreferrer" class="ink-link">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Paper Colophon Footer -->
+      <footer class="colophon">
+        <span class="mono">HARIOM PANDEY · AHMEDABAD, INDIA</span>
+        <span class="colophon__sign">
+          <!-- Subtle minimal ink flourish SVG -->
+          <svg class="sign-svg" width="54" height="16" viewBox="0 0 54 16" fill="none" aria-hidden="true">
+            <path d="M2 12 C12 2, 20 14, 30 7 C38 2, 44 12, 52 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+          </svg>
+          <span class="mono" id="perf-stamp">ZERO-FRAMEWORK STATIC SHEET</span>
+        </span>
+      </footer>
+    </article>
+  </main>
+
+  <!-- Subtle editorial copy toast -->
+  <div id="toast" class="toast mono" role="status" aria-live="polite">
+    Copied pandeyhariom111@gmail.com
+  </div>
+
+  <script src="./main.js" defer></script>
+</body>
+</html>
